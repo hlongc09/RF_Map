@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="vi"><head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-nxNeU7ikJ14x4oIEYAvM1RM42saUhKLLsKMG8Q5uQWg=' 'sha256-VZ/bxabgJh69BlKls1bojoZik95/TCZ/vTYmiqJ3Dcs=' 'sha256-glBqoHA8Wk/pEZ4vkXguKtFwj21Z6gsKChqc23dPauU=' 'sha256-AVCBzMhaBOB9C8EW4hhbnGxPS8F/ElksuYTpyBEhwgk=' 'sha256-v6nsiaJ1IU+k5MlxpJp3src+9zH+hqke4eUHQhQsbDY=' 'sha256-6Hf+Iv36xknN9MrCfWbky0hyxZYK3Nkimp65k8Itr7g=' 'sha256-WezY0rMnedJPG9Jrh8iJDyfkpueFjZk70X5Nh45tJnc=' 'sha256-z+ua/3VgHiHH9fjRY3AU8QxEPRpzOGvC8avMyHmgJb4=' 'sha256-ixkezIawzudMSi+gNdlAeoRdh3x283jZ0OOin/Cx0xY=' 'sha256-fj8IsOlnVQSZqW/Rzt9SjLECudkQAkQIaMZg2QoIDoU=' 'sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=' 'sha256-8SB8e3cw0BONR/RkmMj8+/Vdz9Cpx2rq+jycHYsKvGA=' 'sha256-nkaQ/lo2V7irQbkqNJpPAo9Ji9z0ISBmtNrVFtm7Iwo=' 'sha256-uOC9sQvMxNlko7M9jwa1uyDQ/Zo7Dd2isM61qaoGxc8=' 'unsafe-eval'; script-src-attr 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob: https://*.google.com https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://*.basemaps.cartocdn.com https://*.tile.opentopomap.org; worker-src 'self' blob:; manifest-src 'self'; connect-src 'self' blob: data: https://api.open-meteo.com https://valhalla1.openstreetmap.de https://routing.openstreetmap.de https://router.project-osrm.org; font-src data:; base-uri 'none'; form-action 'none'; object-src 'none'"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-AlMQ7pMNiOKHGnn6pu/Ix0opn/0yVgzgFMYCt6GtZ5U=' 'sha256-VZ/bxabgJh69BlKls1bojoZik95/TCZ/vTYmiqJ3Dcs=' 'sha256-glBqoHA8Wk/pEZ4vkXguKtFwj21Z6gsKChqc23dPauU=' 'sha256-AVCBzMhaBOB9C8EW4hhbnGxPS8F/ElksuYTpyBEhwgk=' 'sha256-v6nsiaJ1IU+k5MlxpJp3src+9zH+hqke4eUHQhQsbDY=' 'sha256-6Hf+Iv36xknN9MrCfWbky0hyxZYK3Nkimp65k8Itr7g=' 'sha256-WezY0rMnedJPG9Jrh8iJDyfkpueFjZk70X5Nh45tJnc=' 'sha256-z+ua/3VgHiHH9fjRY3AU8QxEPRpzOGvC8avMyHmgJb4=' 'sha256-ixkezIawzudMSi+gNdlAeoRdh3x283jZ0OOin/Cx0xY=' 'sha256-fj8IsOlnVQSZqW/Rzt9SjLECudkQAkQIaMZg2QoIDoU=' 'sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=' 'sha256-8SB8e3cw0BONR/RkmMj8+/Vdz9Cpx2rq+jycHYsKvGA=' 'sha256-nkaQ/lo2V7irQbkqNJpPAo9Ji9z0ISBmtNrVFtm7Iwo=' 'sha256-uOC9sQvMxNlko7M9jwa1uyDQ/Zo7Dd2isM61qaoGxc8=' 'unsafe-eval'; script-src-attr 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob: https://*.google.com https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://*.basemaps.cartocdn.com https://*.tile.opentopomap.org; worker-src 'self' blob:; manifest-src 'self'; connect-src 'self' blob: data: https://api.open-meteo.com https://valhalla1.openstreetmap.de https://routing.openstreetmap.de https://router.project-osrm.org; font-src data:; base-uri 'none'; form-action 'none'; object-src 'none'"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <title>Vinaphone RF</title>
 <style>/* required styles */
@@ -759,7 +759,8 @@ body.sopen #tgl,body.sopen #info,body.sopen #ana,body.sopen #uxSheet,body.sopen 
 body.sopen #bar{overflow:visible;max-height:none;background:transparent;box-shadow:none}
 body.sopen #bar>*:not(#sbox){visibility:hidden}
 </style><style>#vpInfo{position:fixed;z-index:5000;left:6px;top:calc(env(safe-area-inset-top,0px) + 2px);font:10px system-ui;color:#000;background:#ffffffb0;border-radius:4px;padding:1px 4px;pointer-events:none}
-html.vpfix #map{bottom:calc(-1 * var(--vpgap))!important;height:auto!important}
+#vpProbe{position:fixed;top:0;bottom:0;left:0;width:0;visibility:hidden;pointer-events:none}
+html.vpfull #map{position:fixed!important;top:0!important;left:0!important;right:0!important;bottom:auto!important;height:var(--full)!important}
 html.vpfix #side,html.vpfix #info,html.vpfix #ana,html.vpfix .leaflet-bottom{translate:0 var(--vpgap)}
 html.vpfix #side #info{translate:none}
 html.vpfix #uxSheet{bottom:calc(-1 * var(--vpgap))}
@@ -4658,11 +4659,13 @@ addEventListener('orientationchange',fix);matchMedia('(orientation:landscape)').
 const b=document.createElement('button');b.id='tgFind';b.type='button';b.textContent='🔍';b.title='Tìm site/cell';t.prepend(b);
 b.onclick=()=>{if(!q.getClientRects().length)document.getElementById('tgMenu').click();q.focus()};})();
 </script><script>;(()=>{const R=document.documentElement,S=R.style,app=navigator.standalone===true||matchMedia('(display-mode:standalone),(display-mode:fullscreen)').matches;
-const d=document.createElement('div');d.id='vpInfo';document.body.appendChild(d);let last=-1;
-function fit(){const port=innerHeight>innerWidth,full=Math.max(screen.width,screen.height),gap=app&&port?full-innerHeight:0,g=gap>0&&gap<=80?gap:0;
- if(app&&port){S.height=S.minHeight=document.body.style.height=full+'px'}else{S.height=S.minHeight=document.body.style.height=''}
- S.setProperty('--vpgap',g+'px');R.classList.toggle('vpfix',g>0);
- d.textContent='b4 · '+(app?'app':'web')+' · màn '+full+' · khung '+innerHeight+' · bù '+g;
- if(g!==last){last=g;setTimeout(()=>dispatchEvent(new Event('resize')),50)}}
+const d=document.createElement('div');d.id='vpInfo';const pr=document.createElement('div');pr.id='vpProbe';document.body.append(d,pr);let last='';
+function fit(){const port=innerHeight>innerWidth,full=Math.max(screen.width,screen.height),box=Math.round(pr.getBoundingClientRect().height),
+ gap=app&&port?full-box:0,g=gap>0&&gap<=80?gap:0,on=app&&port;
+ S.height=S.minHeight=document.body.style.height=on?full+'px':'';S.setProperty('--full',full+'px');S.setProperty('--vpgap',g+'px');
+ R.classList.toggle('vpfull',on);R.classList.toggle('vpfix',g>0);
+ const m=document.getElementById('map'),mh=m?Math.round(m.getBoundingClientRect().height):0;
+ d.textContent='b5 · '+(app?'app':'web')+' · màn '+full+' · khung '+innerHeight+' · lớp '+box+' · bản đồ '+mh+' · bù '+g;
+ const k=on+':'+g+':'+mh;if(k!==last){last=k;setTimeout(()=>dispatchEvent(new Event('resize')),50)}}
 addEventListener('resize',fit);addEventListener('orientationchange',()=>setTimeout(fit,300));addEventListener('pageshow',fit);fit();setTimeout(fit,600);setTimeout(fit,2000)})();
 </script></body></html>
