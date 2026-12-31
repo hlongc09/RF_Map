@@ -1,0 +1,1 @@
+{"name": "RF Map", "short_name": "RF Map", "start_url": "./", "scope": "./", "display": "fullscreen", "background_color": "#263238", "theme_color": "#263238", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
